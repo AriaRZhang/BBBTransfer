@@ -1,0 +1,18 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="bbbtransfer"
+version="0.2.0"
+description="Cohort-relative scoring of a frozen mouse brain endothelial reference"
+requires-python=">=3.10"
+readme="README.md"
+dependencies=["pandas>=2.0","numpy>=1.24"]
+[project.optional-dependencies]
+benchmark=["gseapy==1.1.8","scipy>=1.10"]
+[project.scripts]
+bbbtransfer="bbbtransfer.cli:main"
+[tool.setuptools]
+packages=["bbbtransfer"]
+[tool.setuptools.package-data]
+bbbtransfer=["*.csv"]

@@ -1,0 +1,17 @@
+axis,gene,ensembl_id,orientation
+Junction,Cldn5,ENSMUSG00000041378,1
+Junction,Ocln,ENSMUSG00000021638,1
+Junction,Tjp1,ENSMUSG00000030516,1
+Junction,Tjp2,ENSMUSG00000024812,1
+Junction,Lsr,ENSMUSG00000001247,1
+Junction,F11r,ENSMUSG00000038235,1
+Transcytosis_control,Mfsd2a,ENSMUSG00000028655,1
+Transcytosis_control,Plvap,ENSMUSG00000034845,-1
+Selective_transport,Slc2a1,ENSMUSG00000028645,1
+Selective_transport,Slc7a5,ENSMUSG00000040010,1
+Selective_transport,Slc16a1,ENSMUSG00000032902,1
+Selective_transport,Abcg2,ENSMUSG00000029802,1
+Immune_quiescence,Icam1,ENSMUSG00000037405,-1
+Immune_quiescence,Vcam1,ENSMUSG00000027962,-1
+Immune_quiescence,Sele,ENSMUSG00000026582,-1
+Immune_quiescence,Selp,ENSMUSG00000026580,-1
